@@ -1,0 +1,88 @@
+*{
+    margin: 0px;
+    padding:0px;
+}
+
+body {
+ 
+  background-color: #F7E7E2; /* sandal color */
+  font-family: 'Times New Roman', Times, serif;
+  color:black;
+}
+
+nav{
+
+    background-color: black;
+    color: white;  
+    padding:30px;
+    
+    
+}
+h1,ul,li{
+    display: inline-block;
+}
+
+ul{
+    margin-left:900px;
+}
+li{
+    border-color:#F2F2F2;
+    border-width: 4px;
+    border-style: solid;
+    margin-left:20px;
+    color:white;
+}
+li:hover{
+    color:rgb(79, 46, 209);
+    cursor: pointer;
+}
+
+.search{
+
+   padding:50px;
+    text-align: center;
+    
+    
+    
+
+}
+
+input{
+   
+
+    width: 60%;
+    padding:20px;
+}
+
+.box{
+
+    border-color:black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+    width: 220px;
+        
+   
+    
+}
+.products{
+    text-align: center;
+    
+}
+
+.About{
+    margin-top:30px;
+    text-align: center;
+    padding:20px;
+
+}
+center{
+    margin-top:20px;
+}
+.contact{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding:20px;
+}
+
